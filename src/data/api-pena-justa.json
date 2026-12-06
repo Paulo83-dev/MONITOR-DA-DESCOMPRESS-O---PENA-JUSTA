@@ -1,0 +1,762 @@
+{
+ "fonte": "https://monitoramento-pena-justa.seeu.pje.jus.br/api/v1/monitoramento?codigo=2.5.1.1.1.1&limite=500",
+ "snapshot_em": "2026-12-06T22:40:14.497632+00:00",
+ "registros": [
+  {
+   "nivel": "estadual",
+   "uf": "AC",
+   "ano": 1,
+   "valor_referencia": "0.100000",
+   "valor_calculado": "55.555556",
+   "status_revisao": "não atingida",
+   "revisado": true
+  },
+  {
+   "nivel": "estadual",
+   "uf": "AC",
+   "ano": 2,
+   "valor_referencia": "0.200000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "AC",
+   "ano": 3,
+   "valor_referencia": "0.400000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "AL",
+   "ano": 1,
+   "valor_referencia": "0.100000",
+   "valor_calculado": "0.000000",
+   "status_revisao": "não atingida",
+   "revisado": false
+  },
+  {
+   "nivel": "estadual",
+   "uf": "AL",
+   "ano": 2,
+   "valor_referencia": "0.200000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "AL",
+   "ano": 3,
+   "valor_referencia": "0.400000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "AM",
+   "ano": 1,
+   "valor_referencia": "0.100000",
+   "valor_calculado": "35.714286",
+   "status_revisao": "não atingida",
+   "revisado": true
+  },
+  {
+   "nivel": "estadual",
+   "uf": "AM",
+   "ano": 2,
+   "valor_referencia": "0.200000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "AM",
+   "ano": 3,
+   "valor_referencia": "0.400000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "AP",
+   "ano": 1,
+   "valor_referencia": "0.100000",
+   "valor_calculado": "0.000000",
+   "status_revisao": "não atingida",
+   "revisado": false
+  },
+  {
+   "nivel": "estadual",
+   "uf": "AP",
+   "ano": 2,
+   "valor_referencia": "0.200000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "AP",
+   "ano": 3,
+   "valor_referencia": "0.400000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "BA",
+   "ano": 1,
+   "valor_referencia": "0.100000",
+   "valor_calculado": "0.000000",
+   "status_revisao": "não atingida",
+   "revisado": false
+  },
+  {
+   "nivel": "estadual",
+   "uf": "BA",
+   "ano": 2,
+   "valor_referencia": "0.200000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "BA",
+   "ano": 3,
+   "valor_referencia": "0.400000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "CE",
+   "ano": 1,
+   "valor_referencia": "0.100000",
+   "valor_calculado": "100.000000",
+   "status_revisao": "atingida",
+   "revisado": false
+  },
+  {
+   "nivel": "estadual",
+   "uf": "CE",
+   "ano": 2,
+   "valor_referencia": "0.200000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "CE",
+   "ano": 3,
+   "valor_referencia": "0.400000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "DF",
+   "ano": 1,
+   "valor_referencia": "0.100000",
+   "valor_calculado": "90.000000",
+   "status_revisao": "não atingida",
+   "revisado": true
+  },
+  {
+   "nivel": "estadual",
+   "uf": "DF",
+   "ano": 2,
+   "valor_referencia": "0.200000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "DF",
+   "ano": 3,
+   "valor_referencia": "0.400000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "ES",
+   "ano": 1,
+   "valor_referencia": "0.100000",
+   "valor_calculado": "5.405405",
+   "status_revisao": "não atingida",
+   "revisado": true
+  },
+  {
+   "nivel": "estadual",
+   "uf": "ES",
+   "ano": 2,
+   "valor_referencia": "0.200000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "ES",
+   "ano": 3,
+   "valor_referencia": "0.400000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "GO",
+   "ano": 1,
+   "valor_referencia": "0.100000",
+   "valor_calculado": "5.063291",
+   "status_revisao": "não atingida",
+   "revisado": true
+  },
+  {
+   "nivel": "estadual",
+   "uf": "GO",
+   "ano": 2,
+   "valor_referencia": "0.200000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "GO",
+   "ano": 3,
+   "valor_referencia": "0.400000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "MA",
+   "ano": 1,
+   "valor_referencia": "0.100000",
+   "valor_calculado": "0.000000",
+   "status_revisao": "não atingida",
+   "revisado": false
+  },
+  {
+   "nivel": "estadual",
+   "uf": "MA",
+   "ano": 2,
+   "valor_referencia": "0.200000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "MA",
+   "ano": 3,
+   "valor_referencia": "0.400000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "MG",
+   "ano": 1,
+   "valor_referencia": "0.100000",
+   "valor_calculado": "11.981567",
+   "status_revisao": "atingida",
+   "revisado": false
+  },
+  {
+   "nivel": "estadual",
+   "uf": "MG",
+   "ano": 2,
+   "valor_referencia": "0.200000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "MG",
+   "ano": 3,
+   "valor_referencia": "0.400000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "MS",
+   "ano": 1,
+   "valor_referencia": "0.100000",
+   "valor_calculado": "0.000000",
+   "status_revisao": "não atingida",
+   "revisado": false
+  },
+  {
+   "nivel": "estadual",
+   "uf": "MS",
+   "ano": 2,
+   "valor_referencia": "0.200000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "MS",
+   "ano": 3,
+   "valor_referencia": "0.400000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "MT",
+   "ano": 1,
+   "valor_referencia": "0.100000",
+   "valor_calculado": "0.000000",
+   "status_revisao": "não atingida",
+   "revisado": false
+  },
+  {
+   "nivel": "estadual",
+   "uf": "MT",
+   "ano": 2,
+   "valor_referencia": "0.200000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "MT",
+   "ano": 3,
+   "valor_referencia": "0.400000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "PA",
+   "ano": 1,
+   "valor_referencia": "0.100000",
+   "valor_calculado": "0.000000",
+   "status_revisao": "não atingida",
+   "revisado": false
+  },
+  {
+   "nivel": "estadual",
+   "uf": "PA",
+   "ano": 2,
+   "valor_referencia": "0.200000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "PA",
+   "ano": 3,
+   "valor_referencia": "0.400000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "PB",
+   "ano": 1,
+   "valor_referencia": "0.100000",
+   "valor_calculado": "1.666667",
+   "status_revisao": "não atingida",
+   "revisado": true
+  },
+  {
+   "nivel": "estadual",
+   "uf": "PB",
+   "ano": 2,
+   "valor_referencia": "0.200000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "PB",
+   "ano": 3,
+   "valor_referencia": "0.400000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "PE",
+   "ano": 1,
+   "valor_referencia": "0.100000",
+   "valor_calculado": "0.000000",
+   "status_revisao": "não atingida",
+   "revisado": false
+  },
+  {
+   "nivel": "estadual",
+   "uf": "PE",
+   "ano": 2,
+   "valor_referencia": "0.200000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "PE",
+   "ano": 3,
+   "valor_referencia": "0.400000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "PI",
+   "ano": 1,
+   "valor_referencia": "0.100000",
+   "valor_calculado": "0.000000",
+   "status_revisao": "não atingida",
+   "revisado": false
+  },
+  {
+   "nivel": "estadual",
+   "uf": "PI",
+   "ano": 2,
+   "valor_referencia": "0.200000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "PI",
+   "ano": 3,
+   "valor_referencia": "0.400000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "PR",
+   "ano": 1,
+   "valor_referencia": "0.100000",
+   "valor_calculado": "58.823529",
+   "status_revisao": "não atingida",
+   "revisado": true
+  },
+  {
+   "nivel": "estadual",
+   "uf": "PR",
+   "ano": 2,
+   "valor_referencia": "0.200000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "PR",
+   "ano": 3,
+   "valor_referencia": "0.400000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "RJ",
+   "ano": 1,
+   "valor_referencia": "0.100000",
+   "valor_calculado": "0.000000",
+   "status_revisao": "não atingida",
+   "revisado": false
+  },
+  {
+   "nivel": "estadual",
+   "uf": "RJ",
+   "ano": 2,
+   "valor_referencia": "0.200000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "RJ",
+   "ano": 3,
+   "valor_referencia": "0.400000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "RN",
+   "ano": 1,
+   "valor_referencia": "0.100000",
+   "valor_calculado": "0.000000",
+   "status_revisao": "não atingida",
+   "revisado": false
+  },
+  {
+   "nivel": "estadual",
+   "uf": "RN",
+   "ano": 2,
+   "valor_referencia": "0.200000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "RN",
+   "ano": 3,
+   "valor_referencia": "0.400000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "RO",
+   "ano": 1,
+   "valor_referencia": "0.100000",
+   "valor_calculado": "0.000000",
+   "status_revisao": "não atingida",
+   "revisado": false
+  },
+  {
+   "nivel": "estadual",
+   "uf": "RO",
+   "ano": 2,
+   "valor_referencia": "0.200000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "RO",
+   "ano": 3,
+   "valor_referencia": "0.400000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "RR",
+   "ano": 1,
+   "valor_referencia": "0.100000",
+   "valor_calculado": "0.000000",
+   "status_revisao": "não atingida",
+   "revisado": false
+  },
+  {
+   "nivel": "estadual",
+   "uf": "RR",
+   "ano": 2,
+   "valor_referencia": "0.200000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "RR",
+   "ano": 3,
+   "valor_referencia": "0.400000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "RS",
+   "ano": 1,
+   "valor_referencia": "0.100000",
+   "valor_calculado": "0.000000",
+   "status_revisao": "não atingida",
+   "revisado": false
+  },
+  {
+   "nivel": "estadual",
+   "uf": "RS",
+   "ano": 2,
+   "valor_referencia": "0.200000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "RS",
+   "ano": 3,
+   "valor_referencia": "0.400000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "SC",
+   "ano": 1,
+   "valor_referencia": "0.100000",
+   "valor_calculado": "9.259259",
+   "status_revisao": "não atingida",
+   "revisado": true
+  },
+  {
+   "nivel": "estadual",
+   "uf": "SC",
+   "ano": 2,
+   "valor_referencia": "0.200000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "SC",
+   "ano": 3,
+   "valor_referencia": "0.400000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "SE",
+   "ano": 1,
+   "valor_referencia": "0.100000",
+   "valor_calculado": "100.000000",
+   "status_revisao": "não atingida",
+   "revisado": true
+  },
+  {
+   "nivel": "estadual",
+   "uf": "SE",
+   "ano": 2,
+   "valor_referencia": "0.200000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "SE",
+   "ano": 3,
+   "valor_referencia": "0.400000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "SP",
+   "ano": 1,
+   "valor_referencia": "0.100000",
+   "valor_calculado": "72.222222",
+   "status_revisao": "não atingida",
+   "revisado": true
+  },
+  {
+   "nivel": "estadual",
+   "uf": "SP",
+   "ano": 2,
+   "valor_referencia": "0.200000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "SP",
+   "ano": 3,
+   "valor_referencia": "0.400000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "TO",
+   "ano": 1,
+   "valor_referencia": "0.100000",
+   "valor_calculado": "0.000000",
+   "status_revisao": "não atingida",
+   "revisado": false
+  },
+  {
+   "nivel": "estadual",
+   "uf": "TO",
+   "ano": 2,
+   "valor_referencia": "0.200000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "estadual",
+   "uf": "TO",
+   "ano": 3,
+   "valor_referencia": "0.400000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "nacional",
+   "uf": null,
+   "ano": 1,
+   "valor_referencia": "0.100000",
+   "valor_calculado": "21.888726",
+   "status_revisao": "atingida",
+   "revisado": true
+  },
+  {
+   "nivel": "nacional",
+   "uf": null,
+   "ano": 2,
+   "valor_referencia": "0.200000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  },
+  {
+   "nivel": "nacional",
+   "uf": null,
+   "ano": 3,
+   "valor_referencia": "0.400000",
+   "valor_calculado": null,
+   "status_revisao": null,
+   "revisado": null
+  }
+ ]
+}

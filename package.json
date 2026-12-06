@@ -9,19 +9,20 @@
     "lint": "eslint",
     "validar": "tsx scripts/validar-layouts.ts",
     "gerar:mapa": "node scripts/gerar-mapa.mjs",
-    "gerar:icones": "node scripts/gerar-icones.mjs"
+    "gerar:icones": "node scripts/gerar-icones.mjs",
+    "dados:api": "node scripts/atualizar-copia-api.mjs"
   },
   "dependencies": {
     "@electric-sql/pglite": "^0.5.8",
     "@neondatabase/serverless": "^1.2.0",
     "bcryptjs": "^3.0.3",
     "jose": "^6.2.12",
-    "next": "16.4.0",
-    "react": "19.3.0",
-    "react-dom": "19.3.0",
+    "next": "16.5.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
     "server-only": "^0.0.1",
     "three": "^0.186.1",
-    "zod": "^4.6.5"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@types/node": "^20",
@@ -29,7 +30,7 @@
     "@types/react-dom": "^19",
     "@types/three": "^0.186.0",
     "eslint": "^9",
-    "eslint-config-next": "16.4.0",
+    "eslint-config-next": "16.5.0",
     "tsx": "^4.23.15",
     "typescript": "^5"
   }

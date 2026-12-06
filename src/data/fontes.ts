@@ -42,6 +42,12 @@ export const FONTES = {
     orgao: "CNJ",
     url: "https://www.cnj.jus.br/sistema-carcerario/plano-pena-justa/documentos-relevantes/",
   },
+  apiMonitoramento: {
+    titulo: "API de dados abertos do monitoramento do Pena Justa",
+    orgao: "CNJ",
+    url: "https://monitoramento-pena-justa.seeu.pje.jus.br/documentacao-api",
+    nota: "Consultada pelo site uma vez por dia. Os números são calculados pelo sistema de monitoramento do CNJ e podem mudar até a revisão.",
+  },
   matrizInterativa: {
     titulo: "Matriz interativa do Pena Justa",
     orgao: "CNJ",

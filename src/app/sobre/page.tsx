@@ -121,7 +121,7 @@ export default function Sobre() {
           ))}
         </dl>
         <p>
-          Os dados ficam em arquivos públicos do repositório e são atualizados à mão, a partir de documentos e notícias, com a data da última conferência ({dataCurta(ATUALIZADO_EM)}). “Sem informação” significa só que a UF não aparece entre as que informaram ter espaços no II Informe, o que não prova que ela não tenha salas.
+          Os números do indicador vêm da API de dados abertos do CNJ e são atualizados sozinhos, uma vez por dia. Se a API sair do ar, o site mostra a última cópia salva. Os textos e as cores do mapa ficam em arquivos públicos do repositório e são atualizados à mão, a partir de documentos e notícias, com a data da última conferência ({dataCurta(ATUALIZADO_EM)}). “Sem informação” significa só que a UF não aparece entre as que informaram ter espaços no II Informe, o que não prova que ela não tenha salas.
         </p>
       </section>
 
