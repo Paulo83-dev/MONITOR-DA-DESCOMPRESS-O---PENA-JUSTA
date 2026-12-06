@@ -4,8 +4,10 @@ import IndicadorNacional from "@/components/IndicadorNacional";
 import MapaUF from "@/components/MapaUF";
 import { NOVIDADES } from "@/data/novidades";
 import { dataLonga } from "@/lib/formato";
+import { dadosDoIndicador } from "@/lib/penaJustaApi";
 
-export default function Painel() {
+export default async function Painel() {
+  const dados = await dadosDoIndicador();
   const novidades = [...NOVIDADES].reverse();
   return (
     <>
@@ -15,7 +17,7 @@ export default function Painel() {
         <p className="lead">
           O Pena Justa manda criar espaços de descompressão nos estabelecimentos prisionais. Este painel reúne o que já foi informado, o que foi comprovado e o que foi noticiado, com a fonte de cada dado.
         </p>
-        <IndicadorNacional />
+        <IndicadorNacional dados={dados} />
         <Compartilhar />
       </section>
 
@@ -25,7 +27,7 @@ export default function Painel() {
             <p className="eyebrow">Estado por estado</p>
             <h2 id="h-mapa">Onde há salas, segundo as fontes públicas</h2>
           </div>
-          <MapaUF />
+          <MapaUF dados={dados} />
         </div>
       </section>
 

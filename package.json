@@ -9,7 +9,8 @@
     "lint": "eslint",
     "validar": "tsx scripts/validar-layouts.ts",
     "gerar:mapa": "node scripts/gerar-mapa.mjs",
-    "gerar:icones": "node scripts/gerar-icones.mjs"
+    "gerar:icones": "node scripts/gerar-icones.mjs",
+    "dados:api": "node scripts/atualizar-copia-api.mjs"
   },
   "dependencies": {
     "@electric-sql/pglite": "^0.5.8",

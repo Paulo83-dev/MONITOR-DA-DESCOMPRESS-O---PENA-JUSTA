@@ -4,7 +4,8 @@ import { useState } from "react";
 import { FONTES } from "@/data/fontes";
 import { MAPA_ALTURA, MAPA_LARGURA, MAPA_UF } from "@/data/mapa-uf";
 import { SITUACOES, UFS, UFS_ORDENADAS, contagemPorSituacao, type Situacao } from "@/data/ufs";
-import { dataCurta } from "@/lib/formato";
+import { dataCurta, percentual } from "@/lib/formato";
+import { rotuloAvaliacao, type DadosApi, type ResultadoAno } from "@/lib/resultadoIndicador";
 
 const ORDEM: Situacao[] = ["documentado", "informado", "em_implantacao", "sem_informacao"];
 
@@ -13,12 +14,46 @@ const ORDEM_DE_DESENHO = [...UFS].sort((a, b) => Number(a.sigla === "DF") - Numb
 const POR_SIGLA = [...UFS].sort((a, b) => a.sigla.localeCompare(b.sigla));
 
 /** Mapa do Brasil com os estados clicáveis, siglas dos estados pequenos fora do contorno e painel de detalhes. */
-export default function MapaUF() {
+const umaCasa = (v: number) => percentual(Math.round(v * 10) / 10);
+
+/** Bloco com os números da API do CNJ para uma UF. */
+function NumerosCNJ({ resultados, dataDados, copia }: { resultados: ResultadoAno[]; dataDados: string | null; copia: boolean }) {
+  return (
+    <div className="api-bloco">
+      <h4>Sistema de monitoramento do CNJ</h4>
+      {resultados.length ? (
+        <dl>
+          {resultados.map((r) => (
+            <div key={r.ano}>
+              <dt>Ano {r.ano} ({r.periodo}){r.meta !== null ? ` · meta ${percentual(r.meta)}` : ""}</dt>
+              <dd>
+                <b>{umaCasa(r.valor)}</b> dos estabelecimentos{" "}
+                <span className={`etiqueta${r.avaliacao === "atingida" ? " ok" : ""}`}>{rotuloAvaliacao(r.avaliacao)}</span>{" "}
+                <span className={`etiqueta${r.revisado ? "" : " aviso"}`}>{r.revisado ? "Revisado pelo CNJ" : "Ainda em revisão"}</span>
+              </dd>
+            </div>
+          ))}
+        </dl>
+      ) : (
+        <p className="muted">A API ainda não tem valor calculado para esta UF.</p>
+      )}
+      <p className="fonte">
+        O valor é o que o sistema do CNJ calculou com o que a UF informou. A avaliação é o resultado da revisão do CNJ, e as duas coisas podem não bater. Fonte:{" "}
+        <a href={FONTES.apiMonitoramento.url} target="_blank" rel="noopener noreferrer">API de dados abertos do CNJ</a>
+        {dataDados ? `, dados de ${dataDados}` : ""}{copia ? " (cópia salva no site)" : ""}.
+      </p>
+    </div>
+  );
+}
+
+export default function MapaUF({ dados }: { dados: DadosApi }) {
   const [sigla, setSigla] = useState<string | null>(null);
   const [sobre, setSobre] = useState<string | null>(null);
   const uf = UFS.find((u) => u.sigla === sigla) ?? null;
   const contagem = contagemPorSituacao();
   const alternar = (s: string) => setSigla((atual) => (atual === s ? null : s));
+  const dataDados = dados.snapshotEm ? dataCurta(dados.snapshotEm.slice(0, 10)) : null;
+  const ano1 = (s: string) => dados.porUF[s]?.find((r) => r.ano === 1);
   const realces = [...new Set([sobre, sigla].filter((s): s is string => Boolean(s)))];
 
   return (
@@ -129,6 +164,7 @@ export default function MapaUF() {
                   ))}
                 </dl>
               ) : null}
+              <NumerosCNJ resultados={dados.porUF[uf.sigla] ?? []} dataDados={dataDados} copia={dados.origem === "copia"} />
               <div>
                 <h4>Fontes</h4>
                 <ul>
@@ -162,7 +198,7 @@ export default function MapaUF() {
         <div className="tabela-rolagem" style={{ marginTop: "0.75rem" }}>
           <table>
             <thead>
-              <tr><th>UF</th><th>Estado</th><th>Situação</th></tr>
+              <tr><th>UF</th><th>Estado</th><th>Situação</th><th>Ano 1 no sistema do CNJ</th></tr>
             </thead>
             <tbody>
               {UFS_ORDENADAS.map((u) => (
@@ -170,6 +206,13 @@ export default function MapaUF() {
                   <td className="codigo">{u.sigla}</td>
                   <td>{u.nome}</td>
                   <td>{SITUACOES[u.situacao].rotulo}</td>
+                  <td className="mono">
+                    {(() => {
+                      const r = ano1(u.sigla);
+                      if (!r) return <span className="muted">sem valor</span>;
+                      return <>{umaCasa(r.valor)}{r.revisado ? "" : <span className="muted"> (em revisão)</span>}</>;
+                    })()}
+                  </td>
                 </tr>
               ))}
             </tbody>
@@ -178,6 +221,9 @@ export default function MapaUF() {
       </details>
 
       <p className="fonte">
+        A coluna “Ano 1 no sistema do CNJ” vem da{" "}
+        <a href={FONTES.apiMonitoramento.url} target="_blank" rel="noopener noreferrer">API de dados abertos do CNJ</a>
+        {dataDados ? ` (dados de ${dataDados})` : ""}. As cores do mapa continuam seguindo o II Informe e as notícias conferidas.{" "}
         Limites dos estados:{" "}
         <a href={FONTES.ibgeMalhas.url} target="_blank" rel="noopener noreferrer">{FONTES.ibgeMalhas.orgao}, malhas geográficas</a>, com os contornos simplificados.
       </p>

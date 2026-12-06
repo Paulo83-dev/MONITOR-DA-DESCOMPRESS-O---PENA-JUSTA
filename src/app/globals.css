@@ -154,6 +154,7 @@ td.codigo { font-family: var(--font-mono), monospace; font-size: 0.875rem; white
 .escala-eixo span { position: absolute; transform: translateX(-50%); }
 .escala-eixo span:first-child { transform: none; }
 .escala-eixo span:last-child { transform: translateX(-100%); }
+.indicador-selos { display: flex; flex-wrap: wrap; gap: 0.35rem; }
 .indicador-nota { grid-column: 1 / -1; font: 400 0.875rem/1.5 var(--font-ui), system-ui, sans-serif; color: var(--muted); }
 
 .mapa-bloco { display: grid; grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr); gap: clamp(1.25rem, 3vw, 2.5rem); align-items: start; }
@@ -201,6 +202,8 @@ td.codigo { font-family: var(--font-mono), monospace; font-size: 0.875rem; white
 .uf-detalhe dt { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); font-weight: 650; }
 .uf-detalhe dd { margin: 0; font-variant-numeric: tabular-nums; }
 .uf-detalhe ul { margin: 0; padding-left: 1.1rem; display: grid; gap: 0.3rem; }
+.api-bloco { display: grid; gap: 0.5rem; padding-top: 0.7rem; border-top: 1px solid var(--line); }
+.api-bloco dd b { font-weight: 650; }
 .resumo-situacoes { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; font: 400 0.9375rem var(--font-ui), system-ui, sans-serif; }
 .resumo-situacoes b { font: 780 1.6rem/1 var(--font-display), Arial, sans-serif; font-stretch: 75%; margin-right: 0.35rem; }
 
